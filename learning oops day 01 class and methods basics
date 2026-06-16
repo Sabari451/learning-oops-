@@ -1,0 +1,18 @@
+class student{
+    String name;
+    int age;
+    double height;
+}
+public class Main
+{
+	public static void main(String[] args) {
+		student details=new student();
+		details.name="sabari";
+		details.age=21;
+		details.height=5.5;
+		System.out.println(details.name);
+		System.out.println(details.age);
+		System.out.println(details.height);
+		
+	}
+}
